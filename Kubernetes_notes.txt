@@ -1,3 +1,8 @@
+# Incase of minikube missing in powershell :
+ >  $env:PATH += ";C:\mini
+ >  minikube status
+
+
 >> Distributed Computing: Distributed computing refers to a system where multiple computers (or nodes) work together to solve a large problem or process data collaboratively. The tasks are divided among the nodes, enabling parallel processing for faster and more efficient computation.
 
 **Components of Distributed Computing**
@@ -231,3 +236,4 @@ Summary
 By breaking down a complex ML system into microservices and running it on Docker-Kubernetes, you can handle increasing workloads, deploy faster, and maintain a more resilient architecture.
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# We never delete pod manually in actual job.
